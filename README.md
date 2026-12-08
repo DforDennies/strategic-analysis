@@ -14,30 +14,52 @@
 
 ---
 
-## Why This Skill?
+## The Problem
 
-Most framework skills give you a name and a one-paragraph definition. That's not enough to actually *use* frameworks in real consulting, pricing, or strategy work.
+You know MECE. You've heard of Five Forces. You can name-drop JTBD in a meeting.
 
-**This skill is different:**
+But when it's 11 PM and you're building a pricing proposal due tomorrow — can you actually *apply* Monetizing Innovation's 9 rules? Do you remember the difference between Leader/Filler/Killer features? Can you explain when Bertrand competition matters instead of Cournot?
 
-| Feature | Others | Strategic Analysis |
-|---------|--------|--------------------|
-| Framework count | 5–50 | **100+** |
-| Depth per framework | 1 paragraph | **Full definition, sub-factors, criteria, examples, common mistakes** |
-| Game theory | 0–3 models | **32 models with payoff matrices** |
-| Active diagnosis | List only | **5-step process: diagnose → select → apply → combine → meta** |
-| Framework comparison | None | **Decision tree + comparison criteria + trade-off explanations** |
-| Multi-framework combos | None | **4 combination patterns with scenario recipes** |
-| Pricing frameworks | Basic | **Monetizing Innovation 9 rules + 5 models + behavioral pricing** |
-| Language | English only | **Bilingual (English + Traditional Chinese)** |
+**Most people can't.** And most AI tools make it worse:
+
+> *"Here's a SWOT analysis: Strengths — you have a good team. Weaknesses — competition exists."*
+
+That's not analysis. That's a template with blanks filled in. You'd be embarrassed to show it to a client. You'd be embarrassed to show it to yourself.
+
+**The gap isn't knowing framework names. It's knowing how to actually use them** — the sub-factors, the judgment criteria, the common mistakes, the "when NOT to use this" that separates real analysis from decoration.
+
+---
+
+## What This Skill Does
+
+It gives your AI agent a **consultant's reference library** — not framework summaries, but the depth a senior analyst would need to do real work:
+
+- **Every framework** has: What / When / When NOT / Sub-factors / Judgment Criteria / Examples / Common Mistakes
+- **Active 5-step process** that diagnoses your problem before recommending a framework
+- **Decision tree** so you don't just pick whatever you used last time
+- **Combination patterns** for real problems that need multiple frameworks
+- **Anti-patterns** that catch shallow analysis before it ships
+
+### How it's different
+
+| | Others | This Skill |
+|--|--------|------------|
+| **Depth** | 1 paragraph per framework | Full sub-factors, criteria, examples, common mistakes |
+| **Framework count** | 5–50 | **100+** across 14 categories |
+| **Game theory** | 0–3 models | **32 models** with payoff matrices |
+| **Process** | "Here's a list" | **Diagnose → Select → Apply → Combine → Meta** |
+| **Judgment** | Structure only | **"So what" required** — framework is skeleton, judgment is flesh |
+| **Pricing** | Basic | **Monetizing Innovation 9 rules + L/F/K + G/B/B + WTP + behavioral** |
+| **Failure prevention** | None | **Anti-patterns + "when NOT to use" for every framework** |
+| **Language** | English only | **Bilingual (English + Traditional Chinese)** |
 
 ### The 5-Step Process
 
 ```
 Step 0: Load Knowledge     — Two modes: quick (index only) or full (index + reference)
-Step 1: Problem Diagnosis  — Classify the problem type (diagnostic/prescriptive/evaluative/predictive/prioritization/communication)
+Step 1: Problem Diagnosis  — Classify the problem type before choosing a framework
 Step 2: Framework Selection — Decision tree + multi-framework conflict resolution
-Step 3: Rigorous Application — MECE check, judgment (not just structure), acknowledge uncertainty
+Step 3: Rigorous Application — MECE check, judgment (not just structure), flag uncertainty
 Step 4: Combine & Narrate — Funnel, Diagnosis-Prescription, Temporal, or Adversarial patterns
 Step 5: Meta-Knowledge    — Compare frameworks, explain trade-offs, answer "which framework when?"
 ```

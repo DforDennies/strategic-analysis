@@ -4,9 +4,9 @@
 
 ## Pyramid Principle
 
-**What:** A communication structure developed by Barbara Minto at McKinsey. Core principle: lead with the conclusion, then expand into supporting arguments. The audience gets the answer first, then decides whether to dig into the details.
+**What:** A communication structure developed by Barbara Minto at McKinsey. Core principle: lead with the conclusion, then layer supporting arguments beneath it. The audience gets the answer first, then decides whether to dig into the details.
 
-**When:** Writing emails, building presentations, drafting proposals — any situation requiring persuasion or reporting.
+**When:** Writing emails, building presentations, drafting proposals, or any situation that requires persuasion or reporting.
 
 **Structure:**
 ```
@@ -18,48 +18,48 @@ Evidence     Evidence     Evidence
 ```
 
 **Rules:**
-1. **Lead from the top:** Your first sentence is your conclusion or recommendation
-2. **Logical grouping:** Supporting arguments must be MECE relative to each other
-3. **Explain downward:** Each layer answers the "Why?" or "How?" of the layer above
-4. **Same type at each level:** Items on the same layer must be the same kind (all reasons, all steps, or all examples)
+1. **Lead with the top:** Your first sentence is your conclusion or recommendation
+2. **Logical grouping:** Supporting points must be MECE
+3. **Downward explanation:** Each layer answers "Why?" or "How?" from the layer above
+4. **Same-layer consistency:** Items at the same level must be the same type (all reasons, all steps, or all examples)
 
 **Vertical Logic:**
 - Q&A relationship between layers
-- Reader sees the conclusion → asks "Why?" → the next layer answers
-- Reader sees the reason → asks "How?" → the layer below answers
-- **Test:** Cover the layer below and check whether the current layer prompts a question → does the next layer answer it?
+- Reader sees the conclusion and asks "Why?" → next layer answers
+- Reader sees the reasons and asks "How?" → layer below answers
+- **Test:** Cover the layer below — does the current layer raise a question the hidden layer answers?
 
 **Horizontal Logic:**
-- The arrangement of items within the same layer, two approaches:
+- Two ways to arrange items within the same layer:
 
-| Approach | Logic | Best for |
-|----------|-------|----------|
+| Method | Logic | Best For |
+|--------|-------|----------|
 | **Deductive** | Major premise → Minor premise → Conclusion | Persuasion, controversial conclusions |
 | **Inductive** | Fact A + B + C → Generalized conclusion | Presenting evidence, unsurprising conclusions |
 
-- Only one approach per layer (no mixing)
-- Inductive item ordering: by importance / by time / by structure
+- Use only one method per layer (never mix)
+- For inductive: order by importance / chronology / structure
 
 **Action Title Rule:**
-- The golden rule of McKinsey/BCG slides: every slide title must be a complete argument sentence, not a topic label
-- Bad: "Market Analysis" / "Competitive Landscape" / "Financial Performance"
-- Good: "Target market will grow 40% over three years, driven by regulatory deregulation"
-- **Test:** Read only the slide titles in sequence → they should tell the complete story (Storyline Test)
+- The golden rule of McKinsey/BCG slide decks: every slide title must be a complete argument sentence, not a topic label
+- Bad: "Market Analysis" "Competitive Landscape" "Financial Performance"
+- Good: "Target market will grow 40% in three years, driven by regulatory deregulation"
+- **Test:** Read only the slide titles in sequence — they should tell the complete storyline (storyline test)
 
 **Example:**
 ```
 Conclusion: We should choose Option A
 ├── Reason 1: Lowest cost (30% less than B)
-├── Reason 2: Lowest risk (similar case precedent exists)
+├── Reason 2: Lowest risk (similar case studies exist)
 └── Reason 3: Shortest timeline (3 months vs. 6 months)
 ```
 
 **Common Mistakes:**
-- Starting with background narrative, making the audience guess the conclusion
-- Arguments overlap (not ME) or have gaps (not CE)
-- Mixing different types at the same layer (reasons and steps jumbled together)
-- Conclusion too vague ("We need to improve" → change to "We should do X to achieve Y")
-- Slide titles are topic labels instead of argument sentences (the most common consulting slide error)
+- Starting with the background story, making the audience guess your conclusion
+- Overlap between arguments (not ME) or gaps (not CE)
+- Mixing different types at the same level (reasons and steps jumbled together)
+- Vague conclusions ("We need to improve" → rewrite as "We should do X to achieve Y")
+- Slide titles as topic labels instead of argument sentences (the most common consulting deck error)
 
 ---
 
@@ -67,150 +67,157 @@ Conclusion: We should choose Option A
 
 **What:** The "opening formula" of the Pyramid Principle. Used to build consensus, create tension, and introduce your core argument within the first 30 seconds.
 
-**When:** The opening of a presentation, the first slide of a proposal, the first paragraph of an email. Any situation where you need to hook audience attention.
+**When:** The opening of a presentation, the first page of a proposal, the first paragraph of an email. Any moment where you need to hook the audience's attention.
 
 **Structure:**
 
 | Element | Function | Tense |
 |---------|----------|-------|
-| **S — Situation** | Universally agreed facts / context | Past or present |
+| **S — Situation** | Facts/context everyone agrees on | Past or present |
 | **C — Complication** | What went wrong / what changed | Present |
-| **Q — Question** | So what question must we answer? | — |
-| **A — Answer** | My recommendation / conclusion (= Pyramid top) | Future |
+| **Q — Question** | What question must we answer? | — |
+| **A — Answer** | Your recommendation/conclusion (= Pyramid top) | Future |
 
-**Example (AI Training Proposal):**
+**Example (AI Platform Proposal):**
 ```
-S: Acme Corp deployed ChatGPT Enterprise six months ago, and competitors are aggressively advancing their AI initiatives.
-C: But only a handful of employees actually use it. Most don't know how. Meanwhile, competitors are already shipping real results.
-Q: How should we structure our AI training program to effectively close the gap?
-A: A three-wave approach — company-wide awareness → deep training for champions → scenario-based rollout.
+S: Netflix has rolled out internal AI tooling across all business units, 
+   and competitors are aggressively building AI-powered workflows.
+C: But adoption is stalling — most employees don't know how to use the tools, 
+   and competitors are already shipping real results.
+Q: How should we structure our AI enablement program to close the gap?
+A: A three-wave rollout — Awareness → Power User Training → Department-Level Adoption.
 ```
 
 **Variants:**
 
-| Variant | Structure | Best for |
-|---------|----------|----------|
+| Variant | Structure | Best For |
+|---------|-----------|----------|
 | **SCQA** | Classic | Most situations |
-| **QSCA** | Lead with the question, then context | Audience already knows the background, wants to get straight to the point |
-| **ASCQ** | Lead with the answer | CEO briefings, extremely limited time |
-| **CSA** | Omit Q (the audience naturally asks it) | Internal reports |
+| **QSCA** | Lead with the question, then context | Audience already knows the background |
+| **ASCQ** | Lead with the answer | CEO briefing, extremely short time |
+| **CSA** | Drop Q (audience will naturally ask it) | Internal reports |
 
-**Worked Example (Enterprise SaaS Governance Proposal — Opening Slide):**
+**Worked Example (Enterprise SaaS Governance Pitch — Page 1):**
 ```
-S: Global Financial Group's 10 business units have fully deployed ChatGPT Enterprise, with over 2,000 monthly active users.
-   The SEC and EU AI Act now require financial institutions to establish AI usage audit mechanisms.
+S: Acme Corp's 10 business units have fully adopted ChatGPT Enterprise, 
+   with 2,000+ monthly active users.
+   The SEC's 2025 AI governance guidance now requires firms to establish 
+   usage audit mechanisms.
    
-C: But there is no unified usage monitoring — who is using what, whether compliance lines are crossed,
-   management has no visibility. Key competitors have already begun deploying AI governance platforms.
+C: But there's no unified usage monitoring — who's using it, for what, 
+   whether there are violations — leadership has zero visibility.
+   Competitors (JPMorgan, Goldman Sachs) are already deploying AI governance platforms.
    
-Q: How can Global Financial establish comprehensive AI governance without disrupting user experience?
+Q: How can Acme establish comprehensive AI usage governance without 
+   degrading the user experience?
 
-A: Deploy the governance platform in a three-phase approach: Visibility → Control → Auditability within three months.
+A: Deploy the Audit platform in three phases — 
+   Visibility → Control → Compliance — within 90 days.
 ```
 
 **Common Mistakes:**
 - S goes on too long (keep background to 2 sentences max)
-- C is not sharp enough (the audience should feel "this really is a problem")
-- Skipping Q and jumping straight to A (the audience hasn't formed the question in their mind yet)
-- A is too abstract (must be specific enough to drive a decision)
-- S and C are blended (S is consensus fact; C is the tension-creating turn)
+- C isn't sharp enough (the audience should feel "this really is a problem")
+- Skipping Q and jumping straight to A (the audience hasn't formed the question in their minds yet)
+- A is too abstract (it must be specific enough to drive a decision)
+- S and C blended together (S is shared facts; C is the tension-creating twist)
 
 ---
 
 ## Past / Present / Future Narrative
 
-**What:** Uses a timeline as the first-layer MECE breakdown, with structured analysis nested inside each time segment. The exterior is narrative; the interior is logic.
+**What:** Uses a timeline as the first-layer MECE split, with structured analysis nested inside each time period. The outside is story; the inside is logic.
 
-**When:** Client advisory sessions, kickoff meetings, situations where you need to build consensus before deriving a recommendation.
+**When:** Client consultations, kickoff meetings, any situation where you need to build consensus before deriving a plan.
 
 **Structure:**
 ```
-Past (what happened) → Present (where the gap is) → Future (how to move forward)
-     Diagnostic material    Problem framing            Decision convergence
+Past (what happened) → Present (where's the gap) → Future (what to do)
+     Diagnostic data       Problem framing           Decision convergence
 ```
 
 **Each segment serves a different function:**
 
-| Segment | Function | Breakdown approach |
-|---------|----------|--------------------|
+| Segment | Function | How to Split |
+|---------|----------|-------------|
 | **Past** | Create urgency | What peers did vs. what we did |
 | **Present** | Frame the problem | Gap analysis (capability / tools / process / governance) |
-| **Future** | Converge to decisions | MECE path options (A / B / C) |
+| **Future** | Converge on decisions | MECE path options (A / B / C) |
 
-**Strength:** Naturally ME (time periods don't overlap), strong narrative arc, easy for the audience to follow.
-**Weakness:** CE is not guaranteed (may miss parallel issues within the same time window).
+**Strength:** Naturally ME (time periods don't overlap), strong narrative arc, easy for audience to follow.
+**Weakness:** CE is not guaranteed (you may miss parallel issues within the same time period).
 
-**Best Practice:** Use the timeline as the surface-level narrative; embed structural analysis inside each segment.
+**Best Practice:** Use timeline as the surface narrative; embed the structural axis inside each segment.
 
 **Common Mistakes:**
 - "Past" runs too long (the audience wants to hear about the future)
-- "Present" lists facts but doesn't do gap analysis
-- "Future" presents only one option (should offer at least 2-3 MECE paths)
-- No causal link between the three segments (Past analysis should directly lead to the Present gap)
+- "Present" lists facts without gap analysis
+- "Future" has only one option (should have at least 2-3 MECE paths)
+- No causal link between segments (past analysis should directly produce the present gap)
 
 ---
 
 ## So What / Why So / What Now
 
-**What:** A three-question stress test for whether your argument holds up. Can be applied at every layer of the Pyramid.
+**What:** A three-question stress test for whether your argument holds up. Can be used at every layer of the pyramid.
 
-**When:** Self-checking the quality of your reasoning, preparing for pushback from executives or clients.
+**When:** Self-checking argument quality, preparing for pushback from executives or clients.
 
 **Structure:**
 ```
-Your argument ←── "So what?" (What does this mean? What's the impact?)
-     |
+Your point ←── "So what?" (What does this mean? What's the impact?)
+     │
      └──→ Your explanation ←── "Why so?" (Why? Where's the evidence?)
-                |
+                │
                 └──→ Your recommendation ←── "What now?" (So what should we do?)
 ```
 
 **Example:**
 ```
-Statement: "Customer churn rate increased by 15%"
-So what? → If the trend continues, annual revenue will decline by $2M
-Why so? → A new competitor launched and is capturing mid-market customers
-What now? → Recommend launching a mid-market-specific retention program within three months
+Point: "Customer churn rate increased 15%"
+So what? → If the trend continues, annual revenue drops by $2M
+Why so? → A new competitor launched and is capturing mid-market accounts
+What now? → Recommend launching a mid-market retention package within 3 months
 ```
 
 **Common Mistakes:**
-- Only the "what," no "so what" (reporting numbers without explaining significance)
-- "So what" without "why so" (conclusion has no supporting evidence)
-- Analysis without "what now" (audience finishes listening and doesn't know the next step)
+- Only "what," no "so what" (reporting numbers without explaining significance)
+- Has "so what" but no "why so" (conclusion unsupported by evidence)
+- Has analysis but no "what now" (audience doesn't know the next step)
 
 ---
 
-## Minto Grouping (Inductive vs Deductive Ordering)
+## Minto Grouping (Inductive vs. Deductive Ordering)
 
-**What:** Within the Pyramid Principle, the two ways to arrange arguments at the same layer.
+**What:** The two ways to arrange same-layer arguments within the Pyramid Principle.
 
-**When:** Organizing the sequence of supporting arguments. The choice depends on audience preference and argument characteristics.
+**When:** Organizing the sequence of supporting points. The choice depends on audience preference and argument nature.
 
 ### Deductive
 ```
 Major premise → Minor premise → Conclusion
 ```
-- "Every enterprise deploying AI at scale needs governance (major premise)"
-- "Acme Corp is a heavy AI deployer across 10 business units (minor premise)"
-- "Therefore Acme Corp needs an AI governance solution (conclusion)"
+- "Every SaaS company needs AI governance (major premise)"
+- "Acme Corp is a heavy SaaS user (minor premise)"
+- "Therefore Acme needs an AI governance solution (conclusion)"
 
-**Best for:** When the audience needs convincing, or the conclusion is controversial.
+**Best for:** When the audience needs convincing or the conclusion is controversial.
 
 ### Inductive
 ```
 Fact A + Fact B + Fact C → Generalized conclusion
 ```
 - "Client A reduced compliance risk by 30% after deployment"
-- "Client B saved 50 hours per month"
-- "Client C achieved zero audit deficiencies"
-- → "The governance platform has demonstrated measurable impact across diverse deployments"
+- "Client B saved 50 hours per month after deployment"
+- "Client C passed audit with zero findings after deployment"
+- → "The Audit product has proven governance impact"
 
-**Best for:** When the audience prefers evidence-first, or the conclusion is not surprising.
+**Best for:** When the audience prefers evidence and the conclusion is not surprising.
 
 **Common Mistakes:**
-- The major premise in a deductive argument isn't accepted by the audience (the entire argument collapses)
-- Too few inductive examples or they're not MECE (3 examples is the minimum)
-- Mixing deductive and inductive at the same layer (pick one)
+- The major premise in a deductive chain isn't accepted (the entire argument collapses)
+- Inductive examples aren't MECE or too few (3 examples is the floor)
+- Mixing deductive and inductive at the same level (pick one)
 
 ---
 
@@ -218,48 +225,48 @@ Fact A + Fact B + Fact C → Generalized conclusion
 
 **What:** Joseph Campbell's monomyth, simplified by Christopher Vogler into a business storytelling tool. Core structure: the hero leaves the comfort zone → faces challenges → gains insight → returns transformed.
 
-**When:** Brand stories, keynote speeches, case study presentations — any long-form narrative that needs emotional connection.
+**When:** Brand stories, keynote speeches, case study presentations, any long-form narrative requiring emotional connection.
 
-**12 Steps → Business Adaptation (Simplified to 5 Acts):**
+**12 Steps → Business Adaptation (simplified to 5 acts):**
 
 | Act | Hero's Journey | Business Narrative |
 |-----|---------------|-------------------|
 | **1. Ordinary World** | The hero's everyday life | The customer's status quo |
-| **2. Call to Adventure** | A challenge appears | Market shift / new demand emerges |
-| **3. Trials** | Facing difficulties | Previous solutions that failed |
-| **4. Revelation / Treasure** | Finding the answer | Your product / solution |
-| **5. Return Transformed** | Coming back changed | Results after implementation |
+| **2. Call to Adventure** | A challenge arrives | Market shift / new need emerges |
+| **3. Trials** | Encounters difficulty | Previous solutions all failed |
+| **4. Revelation / Treasure** | Finds the answer | Your product / solution |
+| **5. Return Transformed** | Comes back changed | Results after implementation |
 
-**Key Insight:** The customer is the hero, not you. Your product is the "mentor's weapon" (Obi-Wan giving Luke the lightsaber), not the hero itself.
+**Key Insight:** The customer is the hero, not you. Your product is "the mentor's weapon" (Obi-Wan handing Luke a lightsaber), not the hero itself.
 
-**vs SCQA:** SCQA is a logical structure (30-second persuasion). Hero's Journey is a narrative arc (5-30 minutes of emotional engagement). They combine well: SCQA opens → Hero's Journey develops the story.
+**vs SCQA:** SCQA is a logical structure (30-second persuasion). Hero's Journey is a narrative arc (5-30 minutes of emotional impact). They combine well: SCQA opens → Hero's Journey develops.
 
 ---
 
 ## Three-Act Structure
 
-**What:** The oldest narrative structure, dating back to Aristotle. Used in Hollywood screenplays, TED Talks, and business presentations alike.
+**What:** The oldest narrative structure, from Aristotle onward. Used in Hollywood screenwriting, TED Talks, and business presentations alike.
 
 **Structure:**
 ```
      ▲ Tension
-     |        /\ Climax
-     |       /  \
-     |      /    \
-     |     /      \
-     |    /        \
-     |   /          \
-     |──/────────────\──────
-     |                \
+     │        ╱╲ Climax
+     │       ╱  ╲
+     │      ╱    ╲
+     │     ╱      ╲
+     │    ╱        ╲
+     │   ╱          ╲
+     │──╱────────────╲──────
+     │                ╲
      └──────────────────────→ Time
      Act 1    Act 2    Act 3
      Setup   Conflict Resolution
 ```
 
-| Act | Function | Share | Business Application |
-|-----|----------|-------|---------------------|
+| Act | Function | Share | Business Context |
+|-----|----------|-------|-----------------|
 | **Act 1: Setup** | Establish context, introduce characters, set the stage | ~25% | Market background, customer pain points |
-| **Act 2: Conflict** | Escalating challenges, failed attempts, peak tension | ~50% | Competitive analysis, why existing solutions fall short |
+| **Act 2: Conflict** | Escalate challenges, show failed attempts, peak tension | ~50% | Competitive analysis, why current solutions fall short |
 | **Act 3: Resolution** | Solve the problem, show results | ~25% | Your solution, expected outcomes, call to action |
 
 **vs SCQA:** SCQA compresses three acts into 30 seconds. Three-Act Structure is the fully expanded version.
@@ -268,34 +275,34 @@ Fact A + Fact B + Fact C → Generalized conclusion
 
 ## Data Storytelling
 
-**What:** Using a "Context → Data → Insight → Action" structure to make data tell a story. Based on Cole Nussbaumer Knaflic's methodology (*Storytelling with Data*).
+**What:** A framework for making data tell a story using the structure "Context → Data → Insight → Action." Based on Cole Nussbaumer Knaflic's methodology from *Storytelling with Data*.
 
 **Three Elements:**
 ```
       Data
-       /    \
-      /      \
+       ╱    ╲
+      ╱      ╲
 Narrative    Visuals
 ```
 
-All three are essential: Data alone = a report; Narrative alone = empty talk; Visuals alone = pretty but hollow.
+All three are essential: Data alone = a spreadsheet. Narrative alone = empty talk. Visuals alone = pretty but hollow.
 
 **Seven Principles:**
-1. **Understand context** — Who is the audience? What decision are they making?
-2. **Choose appropriate visual** — Comparison → bar chart; Trend → line chart; Proportion → pie chart (but almost never use pie charts)
-3. **Eliminate clutter** — Remove every element that doesn't convey information (gridlines, 3D effects, excessive color)
-4. **Focus attention** — Use color/bold/size to guide the eye to the most important data point
+1. **Understand context** — Who is the audience? What decision do they need to make?
+2. **Choose appropriate visual** — Comparisons → bar chart; trends → line chart; proportions → (almost never use pie chart)
+3. **Eliminate clutter** — Remove every element that doesn't convey information (gridlines, 3D effects, unnecessary color)
+4. **Focus attention** — Use color / bold / size to guide the eye to the most important data point
 5. **Think like a designer** — Alignment, whitespace, consistency
 6. **Tell a story** — Opening (context), middle (what the data shows), ending (so what)
-7. **Big idea** — One key point per page, stated in a single sentence
+7. **Big idea** — One key point per page, stated in one sentence
 
 **Chart Selection Guide:**
 
-| Purpose | Recommended Chart | Avoid |
-|---------|------------------|-------|
+| Purpose | Recommended | Avoid |
+|---------|------------|-------|
 | Comparison | Bar Chart (horizontal) | 3D bars |
-| Trend | Line Chart | Area chart (unless showing stacked data) |
-| Proportion | Stacked Bar / Treemap | Pie Chart (humans are poor at comparing angles) |
+| Trend | Line Chart | Area chart (unless showing stacked values) |
+| Proportion | Stacked Bar / Treemap | Pie Chart (humans are bad at comparing angles) |
 | Relationship | Scatter Plot | Bubble chart (unless a third dimension is needed) |
 | Distribution | Histogram / Box Plot | — |
 
@@ -303,85 +310,90 @@ All three are essential: Data alone = a report; Narrative alone = empty talk; Vi
 
 ## Consulting Slide Structure
 
-**What:** The universal single-slide structure used by McKinsey / BCG / Bain. Every slide is a self-contained argumentative unit.
+**What:** The standard single-slide structure used at McKinsey / BCG / Bain. Every slide is a self-contained unit of argument.
 
 **Anatomy of a Consulting Slide:**
 ```
 ┌────────────────────────────────────────────────────┐
-│ ACTION TITLE (argument sentence, not a topic label) │
-│ "Target market will grow 40% in three years,        │
+│ ACTION TITLE (argument sentence, not a topic label)│
+│ "Target market will grow 40% in 3 years,           │
 │  driven by regulatory deregulation"                 │
 ├────────────────────────────────────────────────────┤
 │                                                     │
 │              EXHIBIT (chart or table)                │
-│         (visual evidence supporting the             │
-│          Action Title)                              │
+│         (visual evidence supporting Action Title)   │
+│                                                     │
 │                                                     │
 ├────────────────────────────────────────────────────┤
 │ SOURCE: Data source (adds credibility)              │
-│ TAKEAWAY: One-sentence restatement of so what       │
-│           (optional)                                │
+│ TAKEAWAY: One-sentence restatement of so what (opt.)│
 └────────────────────────────────────────────────────┘
 ```
 
 **Rules:**
 1. **One argument per slide** (not one topic per slide)
 2. **Action Title must be a complete sentence** including the so what
-3. **Exhibit must directly support the Action Title** (irrelevant data gets cut)
+3. **Exhibit must directly support the Action Title** (delete irrelevant data)
 4. **All slide titles strung together = the complete storyline** (Storyline Test)
 
 **Storyline Test:**
-- Extract all slide Action Titles and line them up
-- Reading only the titles should convey the full logic of the argument
-- If it doesn't, the structure needs work
+- Extract the Action Title from every slide and lay them out in sequence
+- Reading only these titles should convey the complete argument logic
+- If it doesn't, your structure has a problem
 
 ---
 
-## SBI Feedback Model (Situation-Behavior-Impact)
+## SBI Feedback Model
 
-**What:** A feedback structure developed by the Center for Creative Leadership (CCL). Avoids subjective judgment by focusing on observable behavior and concrete impact.
+**What:** A feedback structure developed by the Center for Creative Leadership (CCL). Avoids subjective judgment by focusing on observable behavior and specific impact.
 
 **When:** Giving or receiving feedback, performance reviews, coaching.
 
 **Structure:**
 - **S — Situation:** When and where it happened
-- **B — Behavior:** What specific behavior you observed (recordable, not inferred motive)
-- **I — Impact:** What effect the behavior had
+- **B — Behavior:** What specific behavior you observed (recordable, not an inference about motive)
+- **I — Impact:** What effect that behavior had
 
 **Example (Positive):**
 ```
-S: During yesterday's client proposal meeting,
-B: you proactively used an ROI calculator to address the client's pricing objection,
-I: the client immediately said they understood the value, the meeting tone shifted positive, and we secured a follow-up meeting.
+S: In yesterday's client proposal meeting,
+B: you proactively used the ROI calculator to address the client's pricing objection,
+I: the client immediately said they understood the value, the meeting tone 
+   shifted positive, and we secured a follow-up meeting.
 ```
 
 **Example (Constructive):**
 ```
-S: During Monday's internal review,
-B: you interrupted a colleague mid-presentation and went straight to your conclusion,
-I: that colleague didn't speak up again for the rest of the meeting, and I'm concerned their perspective wasn't heard.
+S: In Monday's internal review,
+B: you interrupted a colleague mid-presentation and jumped straight to your conclusion,
+I: that colleague didn't speak up again for the rest of the meeting — 
+   I'm concerned their ideas weren't heard.
 ```
 
-**vs General Feedback:** "You did great" → too vague; the person doesn't know what specifically was good. "Your attitude was bad" → subjective judgment; triggers defensiveness. SBI avoids both pitfalls.
+**vs generic feedback:** "You did great" → too vague, the person doesn't know what was good. "Your attitude was bad" → subjective judgment, triggers defensiveness. SBI sidesteps both problems.
 
 ---
 
-## STAR Method (Situation-Task-Action-Result)
+## STAR Method
 
-**What:** A framework for structuring responses to behavioral interview questions. Also works well for case study write-ups and results reporting.
+**What:** A structured framework for answering behavioral interview questions. Also works well for case studies and results reporting.
 
 **Structure:**
 - **S — Situation:** Background and challenge at the time
-- **T — Task:** Your role and responsibility
+- **T — Task:** Your role and responsibilities
 - **A — Action:** What you specifically did (this is the focus — be detailed)
-- **R — Result:** What outcome was produced (quantify whenever possible)
+- **R — Result:** Outcomes produced (quantify where possible)
 
 **Example (Case Study):**
 ```
-S: After a Fortune 500 bank deployed ChatGPT Enterprise across 10 business units, they lacked a unified usage governance mechanism.
-T: As the solutions consultant at the vendor, I was responsible for designing and delivering the governance platform specification.
-A: Completed three cross-functional stakeholder interviews, produced the information architecture, and ran a three-way comparison analysis of Demo vs. interview requirements vs. IA structure.
-R: Delivered a complete specification within 2 weeks; client confirmed 100% requirements coverage; project moved into development.
+S: After Acme Corp's 10 business units adopted ChatGPT Enterprise, 
+   there was no unified usage governance mechanism.
+T: As a solutions consultant, I was responsible for designing 
+   and delivering the governance platform specification.
+A: Completed three cross-departmental interviews, produced the IA architecture, 
+   and ran a three-way gap analysis between Demo ↔ Interview Requirements ↔ Spec.
+R: Delivered the complete specification in 2 weeks; client confirmed 100% 
+   requirement coverage, and the project moved into development.
 ```
 
 **STAR vs SBI:** STAR tells "what I did" (case studies / interviews). SBI tells "what you did + its impact" (feedback / coaching).
@@ -392,29 +404,33 @@ R: Delivered a complete specification within 2 weeks; client confirmed 100% requ
 
 **What:** A five-step persuasive speech structure designed by Alan Monroe (1935). More precisely manipulates audience psychology than the Three-Act Structure.
 
-**When:** Sales proposals, policy advocacy, any presentation requiring the audience to take action.
+**When:** Sales proposals, policy advocacy, any speech that needs the audience to take action.
 
 **Five Steps:**
 
 | Step | Function | Psychological Lever | Execution |
 |------|----------|-------------------|-----------|
-| **1. Attention** | Capture attention | Curiosity | Surprising statistic, provocative question, vivid story |
+| **1. Attention** | Grab attention | Curiosity | Surprising data, provocative question, story |
 | **2. Need** | Establish problem awareness | Pain | Show how severe the problem is |
-| **3. Satisfaction** | Present the solution | Hope | How your approach solves the problem |
+| **3. Satisfaction** | Present the solution | Hope | How your solution addresses the problem |
 | **4. Visualization** | Paint the future | Desire / Fear | Life with the solution vs. life without |
-| **5. Action** | Explicit next step | Momentum | Specific to "Reply by Friday" |
+| **5. Action** | Clear next step | Momentum | Specific: "Reply by Friday" |
 
-**Example (Enterprise Governance Sales Proposal):**
+**Example (Enterprise Governance Sales Pitch):**
 ```
-1. Attention: "The SEC fined three financial institutions last month for failing to establish AI usage governance."
-2. Need: "Right now, 2,000 employees' AI usage behavior is entirely invisible — who entered what, whether customer data leaked."
-3. Satisfaction: "Our governance platform delivers real-time monitoring plus automated compliance reporting, without disrupting workflows."
-4. Visualization: "After deployment, the CRO receives a monthly governance report, and when auditors arrive, you have a complete audit trail.
-                     If you don't act? You could be the next headline."
-5. Action: "Here's a two-week POC plan at $X. Can we decide today?"
+1. Attention: "The SEC fined three firms last month for failing to establish 
+              AI usage governance mechanisms."
+2. Need:     "Right now, 2,000 employees' usage behavior is completely invisible —
+              who entered what, whether client data was leaked."
+3. Satisfaction: "The Audit platform provides real-time monitoring plus automated 
+              compliance reporting, without disrupting the user experience."
+4. Visualization: "After deployment, your CRO gets a monthly governance report, 
+              and when auditors come, you have a complete audit trail.
+              Without it? You could be the next firm fined."
+5. Action:   "Here's a two-week POC plan. Cost is X. Can we lock this in today?"
 ```
 
-**vs SCQA:** SCQA leans on logic (establish context then derive). Monroe leans on emotional orchestration (create urgency then offer relief). They combine effectively.
+**vs SCQA:** SCQA leans on logic (context first, then derivation). Monroe leans on emotional manipulation (create fear first, then offer the solution). The two combine well.
 
 ---
 
@@ -426,44 +442,44 @@ R: Delivered a complete specification within 2 weeks; client confirmed 100% requ
 
 ### 1. Situation-based Storyline
 ```
-Describe the situation → Present findings → Recommend actions
+Describe the situation → Present findings → Recommend a solution
 ```
-- Best for: First engagement, client is unsure where the problem lies
+- Best for: First engagement, client is still unsure where the problem lies
 - Tone: Exploratory, learning-oriented
 
 ### 2. Action-based Storyline
 ```
-Recommended Action A → Recommended Action B → Recommended Action C → Expected outcomes
+Recommended Action A → Recommended Action B → Recommended Action C → Expected Outcome
 ```
-- Best for: Client already understands the problem, wants solutions directly
+- Best for: Client already knows the problem, wants to hear solutions directly
 - Tone: Directive, results-oriented
 - **Most commonly used at McKinsey**
 
 ### 3. Hypothesis-based Storyline
 ```
-State hypothesis → Supporting evidence 1 → Supporting evidence 2 → Supporting evidence 3 → Therefore recommend
+State hypothesis → Supporting Evidence 1 → Evidence 2 → Evidence 3 → Therefore recommend
 ```
-- Best for: Board meetings, situations requiring rigorous argumentation
-- Tone: Academic, evidence-oriented
+- Best for: Board presentations, situations requiring rigorous argumentation
+- Tone: Academic, evidence-driven
 
 **Common Mistakes:**
-- Mixing storyline types within the same presentation (choose one and carry it through)
-- Audience wants action-based but you deliver situation-based (they feel you're stalling)
-- In hypothesis-based, being afraid to state the hypothesis (it degenerates into a meandering analysis report)
+- Mixing storyline types within the same deck (pick one and carry it through)
+- Audience wants action-based but you're using situation-based (they feel you're stalling)
+- Hypothesis-based but afraid to state the hypothesis (devolves into a meandering analysis)
 
 ---
 
 ## Pyramid Principle Application Checklist
 
-**After completing any document or presentation, run this self-check:**
+**After completing any document or presentation, run through this self-check:**
 
 - [ ] Does the first sentence / first slide state the conclusion or recommendation?
 - [ ] Are sub-arguments at each layer MECE?
 - [ ] Does each layer use only one arrangement (inductive or deductive)?
-- [ ] Are items at the same layer the same type?
-- [ ] Does each layer answer the "Why?" or "How?" of the layer above?
+- [ ] Are items at the same level the same type?
+- [ ] Does each layer answer "Why?" or "How?" from the layer above?
 - [ ] Are slide titles argument sentences, not topic labels?
-- [ ] Can titles alone be read as a complete story? (Storyline Test)
+- [ ] Can reading only the titles tell the complete story? (Storyline Test)
 - [ ] Is there an SCQA opening?
-- [ ] Does every data point have a "So What?"
-- [ ] Does the conclusion include a clear "What Now" / Call to Action?
+- [ ] Does every data point have a So What?
+- [ ] Does the ending include a clear What Now / Call to Action?
