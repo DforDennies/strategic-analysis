@@ -6,7 +6,7 @@
 [![Categories](https://img.shields.io/badge/categories-14-green)](#categories)
 [![Game Theory Models](https://img.shields.io/badge/game%20theory-32%20models-orange)](#11-game-theory)
 [![Management Theories](https://img.shields.io/badge/management-30%2B%20theories-purple)](#13-management--organization-theory)
-[![Eval Score](https://img.shields.io/badge/eval-75%2F75%20(%2B88%25%20vs%20baseline)-red)](#evaluation-baseline-vs-skill-on)
+[![Eval Score](https://img.shields.io/badge/eval-74%2F75%20(%2B72%25%20vs%20baseline)-red)](#evaluation-baseline-vs-skill-on)
 [![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
 
 **Compatible with:** Claude Code &middot; GitHub Copilot &middot; Codex &middot; Cursor &middot; Gemini CLI &middot; Any [agentskills.io](https://agentskills.io)-compatible agent
@@ -276,14 +276,14 @@ See the full 5-step analysis in action — these are actual skill outputs, not d
 
 ## Evaluation: Baseline vs Skill-On
 
-We ran a blind A/B evaluation: 3 test cases, each answered once by Claude without the skill (baseline) and once with the skill loaded (skill-on). Scored on 5 dimensions × 5 points each = 25 max per test case.
+We ran a blind A/B evaluation: 3 test cases, each answered once by Claude without the skill (baseline) and once with the skill loaded (skill-on). Scored on 5 dimensions (Depth, Judgment, Accuracy, Actionability, Rigor) × 5 points each = 25 max per test case.
 
 | Test Case | Baseline | Skill-On | Improvement |
 |-----------|:--------:|:--------:|:-----------:|
 | **SaaS Pricing Strategy** — Design a pricing model for a compliance SaaS with flat $500/mo pricing | 14/25 | **25/25** | +79% |
-| **Competitive Response** — Respond to DoorDash launching cloud kitchens at 30% lower prices | 13/25 | **25/25** | +92% |
-| **Framework Meta-Question** — When to use Kotter vs ADKAR for change management | 13/25 | **25/25** | +92% |
-| **Total** | **40/75** | **75/75** | **+88%** |
+| **Competitive Response** — Respond to DoorDash launching cloud kitchens at 30% lower prices | 15/25 | **25/25** | +67% |
+| **Framework Meta-Question** — When to use Kotter vs ADKAR for change management | 14/25 | **24/25** | +71% |
+| **Total** | **43/75** | **74/75** | **+72%** |
 
 ### What Changed
 
