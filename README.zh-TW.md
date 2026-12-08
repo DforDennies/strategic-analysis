@@ -49,20 +49,20 @@ Step 5: 回答框架問題   — 比較框架、解釋 trade-off、回答「什�
 ### Skills CLI
 
 ```bash
-npx skills add dennies1216/strategic-analysis --global
+npx skills add DforDennies/strategic-analysis --global
 ```
 
 ### 手動安裝（Claude Code）
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp -R strategic-analysis ~/.claude/skills/strategic-analysis
 ```
 
 ### 手動安裝（OpenAI Codex）
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp strategic-analysis/AGENTS.md your-project/AGENTS.md
 cp -R strategic-analysis/references your-project/.agents/references
 ```

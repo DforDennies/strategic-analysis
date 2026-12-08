@@ -49,20 +49,20 @@ Step 5: Meta-Knowledge    — Compare frameworks, explain trade-offs, answer "wh
 ### Skills CLI
 
 ```bash
-npx skills add dennies1216/strategic-analysis --global
+npx skills add DforDennies/strategic-analysis --global
 ```
 
 ### Manual Install (Claude Code)
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp -R strategic-analysis ~/.claude/skills/strategic-analysis
 ```
 
 ### Manual Install (OpenAI Codex)
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp strategic-analysis/AGENTS.md your-project/AGENTS.md
 cp -R strategic-analysis/references your-project/.agents/references
 ```

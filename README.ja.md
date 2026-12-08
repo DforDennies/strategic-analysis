@@ -47,20 +47,20 @@ Step 5: メタ知識       — フレームワーク比較、トレードオフ�
 ### Skills CLI
 
 ```bash
-npx skills add dennies1216/strategic-analysis --global
+npx skills add DforDennies/strategic-analysis --global
 ```
 
 ### 手動インストール（Claude Code）
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp -R strategic-analysis ~/.claude/skills/strategic-analysis
 ```
 
 ### 手動インストール（OpenAI Codex）
 
 ```bash
-git clone https://github.com/dennies1216/strategic-analysis.git
+git clone https://github.com/DforDennies/strategic-analysis.git
 cp strategic-analysis/AGENTS.md your-project/AGENTS.md
 cp -R strategic-analysis/references your-project/.agents/references
 ```
