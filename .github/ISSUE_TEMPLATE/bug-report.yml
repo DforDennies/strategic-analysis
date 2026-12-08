@@ -1,0 +1,52 @@
+name: Bug Report
+description: Report an error, inaccuracy, or issue with a framework entry
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What's wrong? Be specific about which framework and what the error is.
+      placeholder: "The Five Forces sub-factors list is missing 'switching costs' under Buyer Power."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: How did you encounter this? What prompt did you use?
+      placeholder: |
+        1. Installed skill via `npx skills add ...`
+        2. Asked: "Use strategic-analysis to evaluate buyer power in my industry"
+        3. The agent listed only 3 sub-factors instead of 5
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Claude Code
+        - OpenAI Codex
+        - GitHub Copilot
+        - Cursor
+        - Gemini CLI
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Screenshots, links, or references that support the correction.

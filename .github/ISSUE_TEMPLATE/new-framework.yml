@@ -1,0 +1,89 @@
+name: New Framework
+description: Propose a new framework to add to the reference files
+labels: ["enhancement", "new-framework"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Framework Name
+      placeholder: e.g., Wardley Mapping, OKR, SPIN Selling
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which reference file should this framework be added to?
+      options:
+        - 01 — Problem Decomposition
+        - 02 — Strategic Analysis
+        - 03 — Prioritization & Decision
+        - 04 — Pricing & Monetization
+        - 05 — Customer & Innovation
+        - 06 — Growth & Metrics
+        - 07 — Communication
+        - 08 — Change Management
+        - 09 — Negotiation
+        - 10 — Financial Analysis
+        - 11 — Game Theory
+        - 12 — Mental Models & Biases
+        - 13 — Management & Organization Theory
+        - 14 — 2x2 Matrix Catalog
+        - New category (describe below)
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: "What — Definition"
+      description: Full definition with historical context. Who proposed it, when, why it matters.
+      placeholder: |
+        What is this framework? Who created it? What problem does it solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: when
+    attributes:
+      label: "When — Use Conditions"
+      description: When to use AND when NOT to use.
+      placeholder: |
+        When to use:
+        - ...
+
+        When NOT to use:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: how
+    attributes:
+      label: "How — Process & Sub-factors"
+      description: Step-by-step process, scoring criteria, sub-factors, or judgment criteria.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: "Example — Real Business Case"
+      description: A real (or realistic) business case, not a toy example.
+    validations:
+      required: true
+
+  - type: textarea
+    id: mistakes
+    attributes:
+      label: "Common Mistakes"
+      description: What goes wrong when people misapply this framework.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: References, links, comparison to similar frameworks, or anything else.
