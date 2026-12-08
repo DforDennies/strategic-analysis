@@ -6,6 +6,7 @@
 [![Categories](https://img.shields.io/badge/categories-14-green)](#categories)
 [![Game Theory Models](https://img.shields.io/badge/game%20theory-32%20models-orange)](#11-game-theory)
 [![Management Theories](https://img.shields.io/badge/management-30%2B%20theories-purple)](#13-management--organization-theory)
+[![Eval Score](https://img.shields.io/badge/eval-75%2F75%20(%2B88%25%20vs%20baseline)-red)](#evaluation-baseline-vs-skill-on)
 [![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
 
 **Compatible with:** Claude Code &middot; GitHub Copilot &middot; Codex &middot; Cursor &middot; Gemini CLI &middot; Any [agentskills.io](https://agentskills.io)-compatible agent
@@ -270,6 +271,31 @@ See the full 5-step analysis in action — these are actual skill outputs, not d
 > Incumbents (Tableau, Power BI) are unlikely to retaliate against a niche entrant focused on Japanese-language compliance analytics — the market segment is too small to trigger a price war. This changes the entry from "dangerous" to "viable if localized."
 
 > [**Full analysis →**](examples/example-market-entry.md)
+
+---
+
+## Evaluation: Baseline vs Skill-On
+
+We ran a blind A/B evaluation: 3 test cases, each answered once by Claude without the skill (baseline) and once with the skill loaded (skill-on). Scored on 5 dimensions × 5 points each = 25 max per test case.
+
+| Test Case | Baseline | Skill-On | Improvement |
+|-----------|:--------:|:--------:|:-----------:|
+| **SaaS Pricing Strategy** — Design a pricing model for a compliance SaaS with flat $500/mo pricing | 14/25 | **25/25** | +79% |
+| **Competitive Response** — Respond to DoorDash launching cloud kitchens at 30% lower prices | 13/25 | **25/25** | +92% |
+| **Framework Meta-Question** — When to use Kotter vs ADKAR for change management | 13/25 | **25/25** | +92% |
+| **Total** | **40/75** | **75/75** | **+88%** |
+
+### What Changed
+
+| Dimension | Baseline Pattern | Skill-On Pattern |
+|-----------|-----------------|------------------|
+| **Depth** | Names frameworks, doesn't apply sub-factors | Full sub-factor analysis with judgment per factor |
+| **Judgment** | Generic conclusions ("differentiate on value") | Sharp, problem-specific insights ("SSO is a Killer — charging destroys the deal with the exact stakeholder who champions your product") |
+| **Accuracy** | Correct but surface-level | Correct with nuance, boundary conditions, and "when NOT to use" |
+| **Actionability** | General recommendations | Specific action plans with owners, timelines, and negotiation guardrails |
+| **Rigor** | No uncertainty flagging | MECE verified, assumptions flagged with confidence levels, alternatives evaluated |
+
+> Full evaluation outputs: [`eval/`](eval/) directory — 3 baseline + 3 skill-on + judge scoring
 
 ---
 
