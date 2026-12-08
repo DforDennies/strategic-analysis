@@ -34,7 +34,7 @@ Most framework skills give you a name and a one-paragraph definition. That's not
 ### The 5-Step Process
 
 ```
-Step 0: Load Knowledge     — Read the reference before using any framework
+Step 0: Load Knowledge     — Two modes: quick (index only) or full (index + reference)
 Step 1: Problem Diagnosis  — Classify the problem type (diagnostic/prescriptive/evaluative/predictive/prioritization/communication)
 Step 2: Framework Selection — Decision tree + multi-framework conflict resolution
 Step 3: Rigorous Application — MECE check, judgment (not just structure), acknowledge uncertainty
